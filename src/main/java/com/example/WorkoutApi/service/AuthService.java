@@ -6,7 +6,6 @@ import com.example.WorkoutApi.dtos.auth.RegisterRequestDto;
 import com.example.WorkoutApi.models.User;
 import com.example.WorkoutApi.repositories.UserRepository;
 import com.example.WorkoutApi.security.JwtUtil;
-import org.springframework.security.core.userdetails.UsernameNotFoundException;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
 
